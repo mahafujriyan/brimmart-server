@@ -81,7 +81,7 @@ app.get('/allProducts', async (req, res) => {
 
   } catch (error) {
     console.error('Error fetching all products:', error);
-    res.status(500).send({ success: false, message: 'Failed to fetch all products' });
+    res.status(500).send({ success: false, message: 'Failed to fetchs all products' });
   }
 });
 
