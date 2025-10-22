@@ -12,11 +12,6 @@
       "src": "/(.*)",
       "dest": "index.js"
     }
-  ],
-  "env": {
-    "PORT": "3000",
-    "DB_USER": "@db_user",
-    "DB_KEY": "@db_key",
-    "FIREBASE_SERVICE_ACCOUNT": "@firebase_service_account"
-  }
+  ]
+  
 }
