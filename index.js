@@ -368,6 +368,7 @@ run().catch(console.dir);
   res.send('Brimmart server is cooking ......')
 })
 
-app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`)
-})
+// app.listen(port, () => {
+//   console.log(`Example app listening on port ${port}`)
+// })
+module.exports = app;
